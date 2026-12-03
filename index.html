@@ -27,14 +27,21 @@
       .overview { text-align:center; }
       h2,.assignment-card h3 { color:var(--green); }
       .overview h2 { font-size:clamp(2rem,3vw,2.6rem); margin-bottom:18px; }
-      .overview-box,.assignment-card { background:#fff; border:1px solid var(--border); border-radius:16px; box-shadow:var(--shadow); padding:24px 28px; }
-      .overview-box { max-width:760px; margin:auto; }
+      .overview-box,.assignment-card,.team-card { background:#fff; border:1px solid var(--border); border-radius:16px; box-shadow:var(--shadow); }
+      .overview-box { max-width:760px; margin:auto; padding:24px 28px; }
       .assignment-grid { display:grid; gap:26px; padding-top:36px; }
       .assignment-card { padding:28px 26px; }
       .assignment-card h3 { font-size:clamp(1.7rem,2.2vw,2.2rem); margin-bottom:14px; }
       .assignment-card p { color:var(--muted); margin-bottom:22px; max-width:720px; }
       .assignment-button { display:inline-block; padding:14px 24px; border-radius:999px; background:var(--green); color:#fff; font-weight:700; text-decoration:none; }
       .assignment-button:hover { background:var(--green-dark); }
+      .team-section { max-width:1000px; margin:0 auto; padding:36px 20px 48px; }
+      .team-section h2 { text-align:center; font-size:clamp(2rem,3vw,2.6rem); margin-bottom:18px; }
+      .team-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:20px; }
+      .team-card { overflow:hidden; text-align:center; }
+      .team-card img { width:100%; height:280px; object-fit:cover; object-position:center 20%; }
+      .team-card h3 { color:var(--green); padding:18px 12px 20px; }
+      @media(max-width:700px) { .team-grid { grid-template-columns:1fr; } .team-card img { height:320px; } }
       @media(max-width:600px) { .header-inner { flex-direction:column; align-items:flex-start; padding:14px 0; } .top-nav { gap:8px; } .overview-box,.assignment-card { padding:20px 16px; } }
     </style>
   </head>
@@ -49,11 +56,19 @@
       </nav>
     </div></header>
     <main>
-      <section class="hero" aria-label="Cedar Pointe Golf Course banner"><img src="Cedar_Pointe.avif" alt="Cedar Pointe Golf Course" /><div class="hero-copy"><h1>Cedar Pointe Golf Course</h1><p>A semester-long marketing project focused on Cedar Pointe Golf Course in Boone, Iowa.</p></div></section>
-      <section class="content overview"><h2>Project overview</h2><div class="overview-box"><p>This page provides an overview of our semester-long marketing project focused on Cedar Pointe Golf Course. Throughout the semester, we applied concepts from web design, user experience, SEO, and digital advertising to evaluate and improve the business's online presence.</p></div></section>
+      <section class="hero" aria-label="Cedar Pointe Golf Course banner"><img src="Cedar_Pointe.avif" alt="Cedar Pointe Golf Course" /><div class="hero-copy"><h1>Cedar Pointe Golf Course</h1><p>A semester-long marketing project</p></div></section>
+      <section class="content overview"><h2>Project overview</h2><div class="overview-box"><p>This page provides an overview of our semester-long marketing project focused on Cedar Pointe Golf Course.</p></div></section>
+      <section class="team-section" aria-labelledby="team-heading">
+        <h2 id="team-heading">Meet the Team</h2>
+        <div class="team-grid">
+          <article class="team-card"><img src="Avery%20Smith.jpg" alt="Avery Smith" /><h3>Avery Smith</h3></article>
+          <article class="team-card"><img src="Eleanor%20Smith.png" alt="Eleanor Smith" /><h3>Eleanor Smith</h3></article>
+          <article class="team-card"><img src="Maggie%20Johnston.jpg" alt="Maggie Johnston" /><h3>Maggie Johnston</h3></article>
+        </div>
+      </section>
       <section class="content assignment-grid" aria-label="Project assignments">
-        <article class="assignment-card"><h3>Website Audit</h3><p>We evaluated Cedar Pointe Golf Course's website through UI, UX, SEO, and performance audits, then developed recommendations to improve usability, accessibility, and the visitor experience.</p><a class="assignment-button" href="website-audit.html">Click here to learn more</a></article>
-        <article class="assignment-card"><h3>Display Ad Campaign</h3><p>We developed a display advertising campaign, identified its target audience and goals, designed four ad sizes, and created a dedicated landing page.</p><a class="assignment-button" href="display-ad-campaign.html">Click here to learn more</a></article>
+        <article class="assignment-card"><h3>Website Audit</h3><p>We evaluated Cedar Pointe Golf Course's website through UI, UX, SEO, and performance audits, then developed recommendations to improve the visitor experience.</p><a class="assignment-button" href="website-audit.html">View Website Audit</a></article>
+        <article class="assignment-card"><h3>Display Ad Campaign</h3><p>We developed a display advertising campaign, identified its target audience and goals, designed four ad sizes, and created a campaign landing page.</p><a class="assignment-button" href="display-ad-campaign.html">View Display Ad Campaign</a></article>
       </section>
     </main>
   </body>
