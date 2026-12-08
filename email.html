@@ -7,87 +7,126 @@
   <meta name="description" content="Join the Cedar Pointe Nine & Wine list for early ticket access, event reminders, and exclusive updates.">
   <style>
     :root {
-      --burgundy-dark: #5b1420;
-      --burgundy: #7a1f2d;
-      --burgundy-soft: #f3e7ea;
-      --cream: #f8f5f0;
-      --cream-dark: #eee8dc;
-      --white: #fff;
-      --ink: #1f2a27;
-      --muted: #5a6a64;
-      --border: #d9d2c5;
-    }
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    html { scroll-behavior: smooth; }
-    body { font-family: Arial, Helvetica, sans-serif; color: var(--ink); background: var(--cream); line-height: 1.6; }
-    img { max-width: 100%; display: block; }
-    a { color: inherit; }
-    .container { width: min(1100px, calc(100% - 40px)); margin: 0 auto; }
+  --burgundy-dark: #5b1420;
+  --burgundy: #7a1f2d;
+  --burgundy-soft: #f3e7ea;
+  --cream: #f8f5f0;
+  --cream-dark: #eee8dc;
+  --white: #fff;
+  --ink: #1f2a27;
+  --muted: #5a6a64;
+  --border: #d9d2c5;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body { font-family: Arial, Helvetica, sans-serif; color: var(--ink); background: var(--cream); line-height: 1.6; }
+img { max-width: 100%; display: block; }
+a { color: inherit; }
+.container { width: min(1100px, calc(100% - 40px)); margin: 0 auto; }
 
-    .site-header { background: var(--white); border-bottom: 1px solid #ddd; position: sticky; top: 0; z-index: 10; }
-    .header-inner { min-height: 88px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
-    .logo { display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--burgundy-dark); font-weight: 800; }
-    .logo img { height: 58px; width: auto; }
-    .top-nav { display: flex; flex-wrap: wrap; gap: 8px; }
-    .top-nav a { text-decoration: none; color: #2d2d2d; font-weight: 700; padding: 10px 14px; border-radius: 8px; }
-    .top-nav a:hover, .top-nav a:focus-visible, .top-nav a.active { background: #e9d8dc; color: #5b1420; }
+.site-header { background: var(--white); border-bottom: 1px solid #ddd; position: sticky; top: 0; z-index: 10; }
+.header-inner { min-height: 88px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+.logo { display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--burgundy-dark); font-weight: 800; }
+.logo img { height: 58px; width: auto; }
+.top-nav { display: flex; flex-wrap: wrap; gap: 8px; }
+.top-nav a { text-decoration: none; color: #2d2d2d; font-weight: 700; padding: 10px 14px; border-radius: 8px; }
+.top-nav a:hover, .top-nav a:focus-visible, .top-nav a.active { background: #e9d8dc; color: #5b1420; }
 
-    .hero { background: linear-gradient(135deg, var(--burgundy-dark), var(--burgundy)); color: var(--cream); padding: 64px 0 72px; }
-    .hero-grid { display: grid; grid-template-columns: 1.08fr 0.92fr; gap: 52px; align-items: center; }
-    .eyebrow { color: var(--cream); font-weight: 800; letter-spacing: 0.12em; text-transform: uppercase; margin-bottom: 10px; }
-    .hero h1 { font-family: Georgia, "Times New Roman", serif; font-size: clamp(2.6rem, 6vw, 4.7rem); line-height: 1.02; margin-bottom: 18px; }
-    .lead { max-width: 560px; font-size: 1.15rem; margin-bottom: 22px; }
-    .benefits { list-style: none; display: grid; gap: 10px; }
-    .benefits li { display: flex; align-items: flex-start; gap: 10px; }
-    .check { width: 22px; height: 22px; flex: 0 0 22px; border-radius: 50%; background: var(--cream); color: var(--burgundy-dark); display: inline-grid; place-items: center; font-weight: 900; }
+.nav-dropdown {
+  position: relative;
+}
 
-    .form-card { background: var(--white); color: var(--ink); border-radius: 16px; padding: 28px; box-shadow: 0 20px 50px rgba(0,0,0,.22); }
-    .form-card h2 { color: var(--burgundy-dark); font-family: Georgia, serif; font-size: 1.75rem; line-height: 1.2; margin-bottom: 6px; }
-    .form-sub { color: var(--muted); margin-bottom: 20px; }
-    .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
-    .field { display: grid; gap: 6px; margin-bottom: 14px; }
-    .field label { font-size: .9rem; font-weight: 800; }
-    .optional { color: var(--muted); font-weight: 400; }
-    .field input, .field select { width: 100%; min-height: 48px; border: 1.5px solid var(--border); border-radius: 8px; padding: 10px 12px; font: inherit; background: var(--white); }
-    .field input:focus, .field select:focus { border-color: var(--burgundy); outline: 3px solid rgba(122,31,45,.18); }
-    .submit-button { width: 100%; min-height: 50px; border: 0; border-radius: 8px; background: var(--burgundy); color: var(--white); font-weight: 900; font-size: 1.02rem; cursor: pointer; }
-    .submit-button:hover { background: var(--burgundy-dark); }
-    .form-note { margin-top: 12px; font-size: .78rem; color: var(--muted); text-align: center; }
-    .form-status { display: none; margin-top: 12px; padding: 12px; border-radius: 8px; background: var(--burgundy-soft); color: var(--burgundy-dark); font-weight: 700; text-align: center; }
-    .form-status.visible { display: block; }
+.nav-dropdown summary {
+  cursor: pointer;
+  font-weight: 700;
+  padding: 10px 14px;
+  border-radius: 8px;
+  list-style: none;
+}
 
-    .section { padding: 72px 0; }
-    .section-heading { max-width: 680px; margin: 0 auto 34px; text-align: center; }
-    .section-heading h2 { color: var(--burgundy-dark); font-family: Georgia, serif; font-size: clamp(2rem, 4vw, 2.65rem); margin-bottom: 8px; }
-    .section-heading p { color: var(--muted); }
-    .audience-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
-    .audience-card { background: var(--white); border: 1px solid var(--border); border-radius: 14px; padding: 24px; box-shadow: 0 8px 20px rgba(91,20,32,.08); }
-    .audience-number { width: 38px; height: 38px; display: grid; place-items: center; border-radius: 50%; background: var(--burgundy); color: var(--white); font-weight: 900; margin-bottom: 16px; }
-    .audience-card h3 { color: var(--burgundy-dark); margin-bottom: 12px; }
-    .audience-card p { color: var(--muted); }
+.nav-dropdown summary::-webkit-details-marker {
+  display: none;
+}
 
-    .mailbox-section { background: var(--cream-dark); }
-    .mailbox { max-width: 760px; margin: 0 auto; background: var(--white); border: 1px solid var(--border); border-radius: 16px; box-shadow: 0 16px 32px rgba(91,20,32,.12); overflow: hidden; }
-    .mailbox-image { margin: 0; }
-    .mailbox-image img { width: 100%; height: auto; display: block; }
+.dropdown-menu {
+  display: none;
+  position: absolute;
+  top: 100%;
+  right: 0;
+  min-width: 210px;
+  padding: 8px;
+  background: var(--burgundy-dark);
+  border-radius: 8px;
+  z-index: 110;
+}
 
-    .site-footer { background: var(--burgundy-dark); color: rgba(255,255,255,.88); padding: 28px 0; text-align: center; }
-    .site-footer p + p { margin-top: 6px; }
+.nav-dropdown[open] .dropdown-menu {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
 
-    :focus-visible { outline: 3px solid #1d63b0; outline-offset: 3px; }
+.dropdown-menu a {
+  color: white;
+  white-space: nowrap;
+}
+
+.hero { background: linear-gradient(135deg, var(--burgundy-dark), var(--burgundy)); color: var(--cream); padding: 64px 0 72px; }
+.hero-grid { display: grid; grid-template-columns: 1.08fr 0.92fr; gap: 52px; align-items: center; }
+.eyebrow { color: var(--cream); font-weight: 800; letter-spacing: 0.12em; text-transform: uppercase; margin-bottom: 10px; }
+.hero h1 { font-family: Georgia, "Times New Roman", serif; font-size: clamp(2.6rem, 6vw, 4.7rem); line-height: 1.02; margin-bottom: 18px; }
+.lead { max-width: 560px; font-size: 1.15rem; margin-bottom: 22px; }
+.benefits { list-style: none; display: grid; gap: 10px; }
+.benefits li { display: flex; align-items: flex-start; gap: 10px; }
+.check { width: 22px; height: 22px; flex: 0 0 22px; border-radius: 50%; background: var(--cream); color: var(--burgundy-dark); display: inline-grid; place-items: center; font-weight: 900; }
+
+.form-card { background: var(--white); color: var(--ink); border-radius: 16px; padding: 28px; box-shadow: 0 20px 50px rgba(0,0,0,.22); }
+.form-card h2 { color: var(--burgundy-dark); font-family: Georgia, serif; font-size: 1.75rem; line-height: 1.2; margin-bottom: 6px; }
+.form-sub { color: var(--muted); margin-bottom: 20px; }
+.form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.field { display: grid; gap: 6px; margin-bottom: 14px; }
+.field label { font-size: .9rem; font-weight: 800; }
+.optional { color: var(--muted); font-weight: 400; }
+.field input, .field select { width: 100%; min-height: 48px; border: 1.5px solid var(--border); border-radius: 8px; padding: 10px 12px; font: inherit; background: var(--white); }
+.field input:focus, .field select:focus { border-color: var(--burgundy); outline: 3px solid rgba(122,31,45,.18); }
+.submit-button { width: 100%; min-height: 50px; border: 0; border-radius: 8px; background: var(--burgundy); color: var(--white); font-weight: 900; font-size: 1.02rem; cursor: pointer; }
+.submit-button:hover { background: var(--burgundy-dark); }
+.form-note { margin-top: 12px; font-size: .78rem; color: var(--muted); text-align: center; }
+.form-status { display: none; margin-top: 12px; padding: 12px; border-radius: 8px; background: var(--burgundy-soft); color: var(--burgundy-dark); font-weight: 700; text-align: center; }
+.form-status.visible { display: block; }
+
+.section { padding: 72px 0; }
+.section-heading { max-width: 680px; margin: 0 auto 34px; text-align: center; }
+.section-heading h2 { color: var(--burgundy-dark); font-family: Georgia, serif; font-size: clamp(2rem, 4vw, 2.65rem); margin-bottom: 8px; }
+.section-heading p { color: var(--muted); }
+.audience-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.audience-card { background: var(--white); border: 1px solid var(--border); border-radius: 14px; padding: 24px; box-shadow: 0 8px 20px rgba(91,20,32,.08); }
+.audience-number { width: 38px; height: 38px; display: grid; place-items: center; border-radius: 50%; background: var(--burgundy); color: var(--white); font-weight: 900; margin-bottom: 16px; }
+.audience-card h3 { color: var(--burgundy-dark); margin-bottom: 12px; }
+.audience-card p { color: var(--muted); }
+
+.mailbox-section { background: var(--cream-dark); }
+.mailbox { max-width: 760px; margin: 0 auto; background: var(--white); border: 1px solid var(--border); border-radius: 16px; box-shadow: 0 16px 32px rgba(91,20,32,.12); overflow: hidden; }
+.mailbox-image { margin: 0; }
+.mailbox-image img { width: 100%; height: auto; display: block; }
+
+.site-footer { background: var(--burgundy-dark); color: rgba(255,255,255,.88); padding: 28px 0; text-align: center; }
+.site-footer p + p { margin-top: 6px; }
+
+:focus-visible { outline: 3px solid #1d63b0; outline-offset: 3px; }
     @media (max-width: 900px) {
       .hero-grid { grid-template-columns: 1fr; }
       .audience-grid { grid-template-columns: 1fr; }
     }
     @media (max-width: 640px) {
-      .container { width: min(100% - 28px, 1100px); }
-      .header-inner { min-height: auto; padding: 12px 0; align-items: flex-start; flex-direction: column; }
-      .top-nav { gap: 4px; }
-      .top-nav a { padding: 8px 9px; }
-      .hero { padding: 44px 0 52px; }
-      .hero-grid { gap: 30px; }
-      .form-row { grid-template-columns: 1fr; }
-      .section { padding: 52px 0; }
+.container { width: min(100% - 28px, 1100px); }
+.header-inner { min-height: auto; padding: 12px 0; align-items: flex-start; flex-direction: column; }
+.top-nav { gap: 4px; }
+.top-nav a { padding: 8px 9px; }
+.hero { padding: 44px 0 52px; }
+.hero-grid { gap: 30px; }
+.form-row { grid-template-columns: 1fr; }
+.section { padding: 52px 0; }
     }
   </style>
 </head>
@@ -97,11 +136,19 @@
       <a class="logo" href="index.html" aria-label="Cedar Pointe Golf Course home">
         <img src="cedar-pointe-logo-300x116.png" alt="Cedar Pointe Golf Course">
       </a>
-      <nav class="top-nav" aria-label="Main navigation">
-        <a href="index.html">Home</a>
-        <a href="ad-page.html">Ad Page</a>
-        <a href="landing-page.html">Landing Page</a>
-        <a class="active" href="email.html" aria-current="page">Email Page</a>
+<nav class="top-nav" aria-label="Main navigation">
+  <a href="index.html">Home</a>
+  <a href="ad-page.html">Ad Page</a>
+  <a href="landing-page.html">Landing Page</a>
+  <a class="active" href="email.html" aria-current="page">Email Page</a>
+  <details class="nav-dropdown">
+    <summary>Assignments</summary>
+    <div class="dropdown-menu">
+      <a href="website-audit.html">Website Audit</a>
+      <a href="display-ad-campaign.html">Display Ad Campaign</a>
+      <a href="email-marketing.html">Email Marketing</a>
+    </div>
+  </details>
       </nav>
     </div>
   </header>
