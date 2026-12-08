@@ -72,29 +72,65 @@
         object-fit: contain;
       }
 
-      .top-nav {
+            .top-nav {
         display: flex;
         align-items: center;
-        gap: 14px;
+        gap: 8px;
         flex-wrap: wrap;
       }
 
-      .top-nav a {
+      .top-nav a,
+      .nav-dropdown summary {
         text-decoration: none;
         color: #2d2d2d;
         font-weight: 700;
-        padding: 10px 16px;
+        padding: 10px 14px;
         border-radius: 8px;
         transition: background-color 0.18s ease, color 0.18s ease;
+        cursor: pointer;
+        list-style: none;
+      }
+
+      .nav-dropdown summary::-webkit-details-marker {
+        display: none;
       }
 
       .top-nav a:hover,
+      .nav-dropdown summary:hover,
       .top-nav a:focus-visible,
-      .top-nav a.active {
+      .top-nav a.active,
+      .dropdown-menu a.active {
         background: var(--nav-hover);
         color: var(--nav-hover-text);
       }
 
+      .nav-dropdown {
+        position: relative;
+      }
+
+      .dropdown-menu {
+        display: none;
+        position: absolute;
+        top: 100%;
+        right: 0;
+        min-width: 210px;
+        padding: 8px;
+        background: var(--white);
+        border: 1px solid var(--border);
+        border-radius: 12px;
+        box-shadow: var(--shadow);
+        z-index: 10;
+      }
+
+      .nav-dropdown[open] .dropdown-menu {
+        display: flex;
+        flex-direction: column;
+      }
+
+      .dropdown-menu a {
+        border-radius: 8px;
+        white-space: nowrap;
+      }
       .top-nav a:focus-visible,
       .assignment-button:focus-visible,
       .back-link:focus-visible {
@@ -272,8 +308,16 @@
           padding-bottom: 14px;
         }
 
-        .top-nav {
-          gap: 8px;
+               .top-nav {
+          width: 100%;
+          gap: 4px;
+        }
+
+        .top-nav a,
+        .nav-dropdown summary {
+          padding: 8px 10px;
+          font-size: 0.9rem;
+        }
         }
 
         .overview-box {
@@ -294,10 +338,19 @@
           <img src="cedar-pointe-logo-300x116.png" alt="Cedar Pointe Golf Course" />
         </a>
 
-        <nav class="top-nav" aria-label="Main navigation">
-          <a href="index.html" class="active">Home</a>
+                <nav class="top-nav" aria-label="Main navigation">
+          <a href="index.html" class="active" aria-current="page">Home</a>
           <a href="ad-page.html">Ad Page</a>
           <a href="landing-page.html">Landing Page</a>
+          <a href="email.html">Email Page</a>
+          <details class="nav-dropdown">
+            <summary>Assignments</summary>
+            <div class="dropdown-menu">
+              <a href="website-audit.html">Website Audit</a>
+              <a href="display-ad-campaign.html">Display Ad Campaign</a>
+              <a href="email-marketing.html">Email Marketing</a>
+            </div>
+          </details>
         </nav>
       </div>
     </header>
