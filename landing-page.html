@@ -113,6 +113,52 @@
         background: var(--nav-hover);
         color: var(--burgundy-dark);
       }
+      .landing-page-rebuild .nav-dropdown {
+  position: relative;
+}
+
+.landing-page-rebuild .nav-dropdown summary {
+  text-decoration: none;
+  color: #2d2d2d;
+  font-weight: 700;
+  padding: 10px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  list-style: none;
+}
+
+.landing-page-rebuild .nav-dropdown summary::-webkit-details-marker {
+  display: none;
+}
+
+.landing-page-rebuild .nav-dropdown summary:hover {
+  background: var(--nav-hover);
+  color: var(--burgundy-dark);
+}
+
+.landing-page-rebuild .dropdown-menu {
+  display: none;
+  position: absolute;
+  top: 100%;
+  right: 0;
+  min-width: 210px;
+  padding: 8px;
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  z-index: 10;
+}
+
+.landing-page-rebuild .nav-dropdown[open] .dropdown-menu {
+  display: flex;
+  flex-direction: column;
+}
+
+.landing-page-rebuild .dropdown-menu a {
+  border-radius: 8px;
+  white-space: nowrap;
+}
 
       .landing-page-rebuild .top-nav a:focus-visible,
       .landing-page-rebuild .primary-button:focus-visible,
