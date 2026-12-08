@@ -3,14 +3,13 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Website Audit</title>
+    <title>Email Marketing</title>
     <style>
       :root {
         --green: #1d4d3f;
         --green-dark: #163e32;
         --white: #ffffff;
         --light-bg: #f5f4f1;
-        --muted: #555555;
         --border: #dfdad5;
         --shadow: 0 10px 24px rgba(0, 0, 0, 0.08);
         --nav-hover: #e9d8dc;
@@ -18,164 +17,42 @@
       }
 
       * { box-sizing: border-box; margin: 0; padding: 0; }
-
-      body {
-        margin: 0;
-        font-family: Arial, sans-serif;
-        background: var(--light-bg);
-        color: #1d1d1d;
-        line-height: 1.6;
-      }
-
+      body { margin: 0; font-family: Arial, sans-serif; background: var(--light-bg); color: #1d1d1d; line-height: 1.6; }
       img { display: block; max-width: 100%; }
       a { color: inherit; }
-
-      .topbar {
-        background: var(--white);
-        border-bottom: 1px solid #d8d8d8;
-        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
-      }
-
+      .topbar { background: var(--white); border-bottom: 1px solid #d8d8d8; box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04); }
       .container { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
-
-      .header-inner {
-        display: flex;
-        align-items: center;
-        justify-content: space-between;
-        min-height: 88px;
-      }
-
+      .header-inner { display: flex; align-items: center; justify-content: space-between; min-height: 88px; }
       .logo { display: flex; align-items: center; }
-
-      .logo img {
-        height: 58px;
-        width: auto;
-        max-width: 220px;
-        object-fit: contain;
-      }
-
-      .top-nav {
-        display: flex;
-        align-items: center;
-        gap: 14px;
-        flex-wrap: wrap;
-      }
-
-      .top-nav a {
-        text-decoration: none;
-        color: #2d2d2d;
-        font-weight: 700;
-        padding: 10px 16px;
-        border-radius: 8px;
-      }
-
-      .top-nav a:hover,
-      .top-nav a:focus-visible,
-      .top-nav a.active,
-      .nav-dropdown.active > .nav-dropdown-toggle {
-        background: var(--nav-hover);
-        color: var(--nav-hover-text);
-      }
-
-      .top-nav a:focus-visible,
-      .nav-dropdown-toggle:focus-visible {
-        outline: 3px solid #1d63b0;
-        outline-offset: 2px;
-      }
-
+      .logo img { height: 58px; width: auto; max-width: 220px; object-fit: contain; }
+      .top-nav { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; }
+      .top-nav a, .nav-dropdown-toggle { text-decoration: none; color: #2d2d2d; font-weight: 700; padding: 10px 16px; border-radius: 8px; }
+      .top-nav a:hover, .top-nav a:focus-visible, .top-nav a.active, .nav-dropdown.active > .nav-dropdown-toggle { background: var(--nav-hover); color: var(--nav-hover-text); }
+      .top-nav a:focus-visible, .nav-dropdown-toggle:focus-visible { outline: 3px solid #1d63b0; outline-offset: 2px; }
       .nav-dropdown { position: relative; }
-
-      .nav-dropdown-toggle {
-        border: 0;
-        background: transparent;
-        color: #2d2d2d;
-        font-weight: 700;
-        padding: 10px 16px;
-        border-radius: 8px;
-        cursor: pointer;
-      }
-
-      .nav-dropdown-menu {
-        display: none;
-        position: absolute;
-        top: calc(100% + 6px);
-        right: 0;
-        min-width: 220px;
-        padding: 8px;
-        background: var(--white);
-        border: 1px solid var(--border);
-        border-radius: 10px;
-        box-shadow: var(--shadow);
-        z-index: 20;
-      }
-
-      .nav-dropdown-menu a {
-        display: block;
-        width: 100%;
-        padding: 9px 12px;
-        white-space: nowrap;
-      }
-
-      .nav-dropdown:hover .nav-dropdown-menu,
-      .nav-dropdown:focus-within .nav-dropdown-menu,
-      .nav-dropdown.open .nav-dropdown-menu {
-        display: block;
-      }
-
+      .nav-dropdown-toggle { border: 0; background: transparent; cursor: pointer; }
+      .nav-dropdown-menu { display: none; position: absolute; top: calc(100% + 6px); right: 0; min-width: 220px; padding: 8px; background: var(--white); border: 1px solid var(--border); border-radius: 10px; box-shadow: var(--shadow); z-index: 20; }
+      .nav-dropdown-menu a { display: block; width: 100%; padding: 9px 12px; white-space: nowrap; }
+      .nav-dropdown:hover .nav-dropdown-menu, .nav-dropdown:focus-within .nav-dropdown-menu, .nav-dropdown.open .nav-dropdown-menu { display: block; }
       main { padding: 48px 20px 64px; }
-
-      .detail-page {
-        max-width: 980px;
-        margin: 0 auto;
-        background: rgba(255, 255, 255, 0.9);
-        border: 1px solid var(--border);
-        border-radius: 18px;
-        box-shadow: var(--shadow);
-        padding: 36px 28px;
-      }
-
-      h1 {
-        text-align: center;
-        color: var(--green);
-        font-size: clamp(2.2rem, 4vw, 3rem);
-        margin-bottom: 28px;
-      }
-
-      .content-box {
-        min-height: 220px;
-        background: #f9f9f8;
-        border: 1px solid var(--border);
-        border-radius: 16px;
-        padding: 24px 20px;
-      }
-
-      .content-box p { color: #2d2d2d; font-size: 1.03rem; line-height: 1.7; }
-
-      .content-box h2 {
-        color: var(--green);
-        font-size: 1.35rem;
-        margin: 1.5rem 0 0.75rem;
-      }
-
+      .detail-page { max-width: 980px; margin: 0 auto; background: rgba(255, 255, 255, 0.9); border: 1px solid var(--border); border-radius: 18px; box-shadow: var(--shadow); padding: 36px 28px; }
+      h1 { text-align: center; color: var(--green); font-size: clamp(2.2rem, 4vw, 3rem); margin-bottom: 28px; }
+      .content-box { min-height: 220px; background: #f9f9f8; border: 1px solid var(--border); border-radius: 16px; padding: 24px 20px; }
+      .content-box p { color: #2d2d2d; font-size: 1.03rem; line-height: 1.7; margin-bottom: 1.25rem; }
+      .content-box p:last-child { margin-bottom: 0; }
+      .content-box h2 { color: var(--green); font-size: 1.35rem; margin: 1.5rem 0 0.75rem; }
       @media (max-width: 700px) {
         .header-inner { flex-direction: column; align-items: flex-start; padding: 14px 0; }
         .top-nav { gap: 8px; }
         .nav-dropdown { width: 100%; }
-        .nav-dropdown-menu {
-          position: static;
-          width: 100%;
-          margin-top: 6px;
-          box-shadow: none;
-        }
+        .nav-dropdown-menu { position: static; width: 100%; margin-top: 6px; box-shadow: none; }
       }
     </style>
   </head>
   <body>
     <header class="topbar">
       <div class="container header-inner">
-        <a href="index.html" class="logo" aria-label="Cedar Pointe Home">
-          <img src="cedar-pointe-logo-300x116.png" alt="Cedar Pointe Golf Course" />
-        </a>
+        <a href="index.html" class="logo" aria-label="Cedar Pointe Home"><img src="cedar-pointe-logo-300x116.png" alt="Cedar Pointe Golf Course" /></a>
         <nav class="top-nav" aria-label="Main navigation">
           <a href="index.html">Home</a>
           <a href="ad-page.html">Ad Page</a>
@@ -184,39 +61,29 @@
           <div class="nav-dropdown active">
             <button class="nav-dropdown-toggle" type="button" aria-haspopup="true" aria-expanded="false" aria-current="page">Assignments ▾</button>
             <div class="nav-dropdown-menu">
-              <a href="website-audit.html" class="active" aria-current="page">Website Audit</a>
+              <a href="website-audit.html">Website Audit</a>
               <a href="display-ad-campaign.html">Display Ad Campaign</a>
-              <a href="email-marketing.html">Email Marketing</a>
+              <a href="email-marketing.html" class="active" aria-current="page">Email Marketing</a>
             </div>
           </div>
         </nav>
       </div>
     </header>
-
     <main>
-      <section class="detail-page" aria-labelledby="website-audit-title">
-        <h1 id="website-audit-title">Website Audit</h1>
+      <section class="detail-page" aria-labelledby="email-marketing-title">
+        <h1 id="email-marketing-title">Email Marketing</h1>
         <div class="content-box">
-          <p>For this assignment, we worked as a group to complete a website audit of Cedar Pointe Golf Course. Our goal was to evaluate the business's website and identify opportunities to improve its online presence.</p>
-          <p>We divided our audit into four main sections: user interface (UI), user experience (UX), on-site SEO, and website performance.</p>
-
-          <h2>User Interface (UI):</h2>
-          <p>We evaluated the website's overall appearance, including its colors, fonts, images, buttons, spacing, and consistency across pages. We identified areas for improvement, such as making the visual style more consistent and improving readability.</p>
-
-          <h2>User Experience (UX):</h2>
-          <p>We evaluated how easily visitors could navigate the website and find important information. We completed the WWWWWW test to determine whether the homepage clearly communicates what the business offers and where visitors should go next.</p>
-
-          <h2>On-Site SEO:</h2>
-          <p>We researched potential keywords and selected target keywords to evaluate Cedar Pointe's search visibility. We checked rankings and examined the site's pages for keyword usage, page titles, headings, and content.</p>
-
-          <h2>Website Performance:</h2>
-          <p>We used Chrome Developer Tools and Lighthouse to evaluate pages on desktop and mobile devices. We recorded performance scores, loading times, accessibility, and other technical measurements.</p>
-
-          <p>This assignment allowed us to apply concepts from class to a real business website. We used research, testing, and measurable results to identify what Cedar Pointe is doing well and what it could improve.</p>
+          <p>For our Email Marketing assignment, we developed an email strategy to help Cedar Pointe Golf Course grow an engaged audience for Nine &amp; Wine and other course updates.</p>
+          <h2>Audience and List Growth</h2>
+          <p>We identified three audiences for the campaign: Nine &amp; Wine ticket buyers, Iowa State students and young professionals in the Ames and Des Moines area, and existing Cedar Pointe golfers and pizza customers in Boone. We planned ways to invite each group to opt in through online checkout, QR-code promotions, and in-person customer outreach.</p>
+          <h2>Subscriber Value</h2>
+          <p>The strategy gives people a clear reason to subscribe, including early access to event details, reminders, exclusive updates, and introductory offers. Ongoing benefits and loyalty rewards help keep the emails useful beyond the first event.</p>
+          <h2>Commercial Email</h2>
+          <p>We designed a branded Nine &amp; Wine email preview featuring the event details, ticket and cart information, food and entertainment, and a call to action linking readers to the event landing page. The email also includes Cedar Pointe contact information and standard subscriber links.</p>
+          <p>This assignment brought together audience planning, opt-in methods, subscriber benefits, and email creative to create a coordinated marketing approach for Cedar Pointe Golf Course.</p>
         </div>
       </section>
     </main>
-
     <script>
       const dropdown = document.querySelector('.nav-dropdown');
       const toggle = dropdown.querySelector('.nav-dropdown-toggle');
