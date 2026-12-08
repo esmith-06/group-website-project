@@ -170,10 +170,45 @@
       font-weight: 500;
     }
 
-    .header-nav a:hover {
-      color: var(--color-white);
-    }
+    .header-nav details {
+  position: relative;
+}
 
+.header-nav summary {
+  color: rgba(255,255,255,0.9);
+  font-size: 0.9rem;
+  font-weight: 500;
+  cursor: pointer;
+  list-style: none;
+}
+
+.header-nav summary::-webkit-details-marker {
+  display: none;
+}
+
+.header-nav .dropdown-menu {
+  display: none;
+  position: absolute;
+  top: 100%;
+  right: 0;
+  min-width: 210px;
+  padding: 8px;
+  background: var(--color-green-dark);
+  border: 1px solid var(--color-green);
+  border-radius: 8px;
+  z-index: 110;
+}
+
+.header-nav details[open] .dropdown-menu {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.header-nav .dropdown-menu a {
+  padding: 8px;
+  white-space: nowrap;
+}
     .header-cta {
       background: var(--color-gold);
       color: var(--color-green-dark) !important;
@@ -513,14 +548,21 @@
     }
 
     @media (max-width: 640px) {
-      .header-nav {
-        display: none;
-      }
+  .header-inner {
+    flex-wrap: wrap;
+  }
 
-      .nav-toggle {
-        display: block;
-      }
+  .header-nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    width: 100%;
+  }
 
+  .header-nav .dropdown-menu {
+    left: 0;
+    right: auto;
+  }
       .form-row {
         grid-template-columns: 1fr;
       }
@@ -558,14 +600,20 @@
         </div>
       </a>
 
-      <nav class="header-nav" aria-label="Main">
-        <a href="#signup">Join the List</a>
-        <a href="#strategy">Our Strategy</a>
-        <a href="#mailbox">Email Preview</a>
-        <a href="#signup" class="header-cta">Get Early Access</a>
+           <nav class="header-nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="ad-page.html">Ad Page</a>
+        <a href="landing-page.html">Landing Page</a>
+        <a href="email.html" aria-current="page">Email Page</a>
+        <details>
+          <summary>Assignments</summary>
+          <div class="dropdown-menu">
+            <a href="website-audit.html">Website Audit</a>
+            <a href="display-ad-campaign.html">Display Ad Campaign</a>
+            <a href="email-marketing.html">Email Marketing</a>
+          </div>
+        </details>
       </nav>
-
-      <button class="nav-toggle" aria-label="Open menu">☰</button>
     </div>
   </header>
 
