@@ -14,8 +14,8 @@
       .container { max-width:1200px; margin:0 auto; padding:0 20px; }
       .header-inner { display:flex; align-items:center; justify-content:space-between; min-height:88px; }
       .logo img { height:58px; width:auto; max-width:220px; object-fit:contain; }
-      .top-nav { display:flex; align-items:center; gap:14px; flex-wrap:wrap; }
-      .top-nav a { text-decoration:none; color:#2d2d2d; font-weight:700; padding:10px 16px; border-radius:8px; }
+      .top-nav { display:flex; align-items:center; gap:8px; flex-wrap:wrap; }
+      .top-nav a { text-decoration:none; color:#2d2d2d; font-weight:700; padding:10px 12px; border-radius:8px; }
       .top-nav a:hover,.top-nav a:focus-visible,.top-nav a.active { background:var(--nav-hover); color:#5b1420; }
       .top-nav a:focus-visible,.assignment-button:focus-visible { outline:3px solid #1d63b0; outline-offset:2px; }
       .hero { position:relative; overflow:hidden; background:#e9e1d5; }
@@ -43,7 +43,7 @@
       .team-card:nth-child(2) img { object-position:center 10%; }
       .team-card h3 { color:var(--green); padding:18px 12px 20px; }
       @media(max-width:700px) { .team-grid { grid-template-columns:1fr; } .team-card img { height:320px; } }
-      @media(max-width:600px) { .header-inner { flex-direction:column; align-items:flex-start; padding:14px 0; } .top-nav { gap:8px; } .overview-box,.assignment-card { padding:20px 16px; } }
+      @media(max-width:600px) { .header-inner { flex-direction:column; align-items:flex-start; padding:14px 0; } .top-nav { gap:4px; } .overview-box,.assignment-card { padding:20px 16px; } }
     </style>
   </head>
   <body>
@@ -51,9 +51,9 @@
       <a href="index.html" class="logo" aria-label="Cedar Pointe Home"><img src="cedar-pointe-logo-300x116.png" alt="Cedar Pointe Golf Course" /></a>
       <nav class="top-nav" aria-label="Main navigation">
         <a href="index.html" class="active" aria-current="page">Home</a>
-        <a href="ad-page.html">Ad Page</a>
-        <a href="landing-page.html">Landing Page</a>
-        <a href="email.html">Email Page</a>
+        <a href="website-audit.html">Website Audit</a>
+        <a href="display-ad-campaign.html">Display Ad Campaign</a>
+        <a href="email-marketing.html">Email Marketing</a>
       </nav>
     </div></header>
     <main>
@@ -69,9 +69,9 @@
         </div>
       </section>
       <section class="content assignment-grid" aria-label="Project assignments">
-        <article class="assignment-card"><h3>Website Audit</h3><p>We evaluated Cedar Pointe Golf Course's website through UI, UX, SEO, and performance audits, then developed recommendations to improve the user experience.</p><a class="assignment-button" href="website-audit.html">Click here to learn more</a></article>
-        <article class="assignment-card"><h3>Display Ad Campaign</h3><p>We developed a display advertising campaign, identified its target audience and goals, designed four ad sizes, and created a digital ad campaign.</p><a class="assignment-button" href="display-ad-campaign.html">Click here to learn more</a></article>
-        <article class="assignment-card"><h3>Email Marketing</h3><p>Assignment text coming soon.</p><a class="assignment-button" href="email.html">Click here to learn more</a></article>
+        <article class="assignment-card" id="website-audit"><h3>Website Audit</h3><p>We evaluated Cedar Pointe Golf Course's website through UI, UX, SEO, and performance audits, then developed recommendations to improve the user experience.</p><a class="assignment-button" href="website-audit.html">Click here to learn more</a></article>
+        <article class="assignment-card" id="display-ad-campaign"><h3>Display Ad Campaign</h3><p>We developed a display advertising campaign, identified its target audience and goals, designed four ad sizes, and created a digital ad campaign.</p><a class="assignment-button" href="display-ad-campaign.html">Click here to learn more</a></article>
+        <article class="assignment-card" id="email-marketing"><h3>Email Marketing</h3><p>Assignment text coming soon.</p><a class="assignment-button" href="email-marketing.html">Click here to learn more</a></article>
       </section>
     </main>
   </body>
