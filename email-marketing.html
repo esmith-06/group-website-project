@@ -26,14 +26,15 @@
       .logo { display: flex; align-items: center; }
       .logo img { height: 58px; width: auto; max-width: 220px; object-fit: contain; }
       .top-nav { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; }
-      .top-nav a, .nav-dropdown-toggle { text-decoration: none; color: #2d2d2d; font-weight: 700; padding: 10px 16px; border-radius: 8px; }
-      .top-nav a:hover, .top-nav a:focus-visible, .top-nav a.active, .nav-dropdown.active > .nav-dropdown-toggle { background: var(--nav-hover); color: var(--nav-hover-text); }
-      .top-nav a:focus-visible, .nav-dropdown-toggle:focus-visible { outline: 3px solid #1d63b0; outline-offset: 2px; }
+      .top-nav a, .nav-dropdown summary { text-decoration: none; color: #2d2d2d; font-weight: 700; padding: 10px 16px; border-radius: 8px; }
+      .top-nav a:hover, .top-nav a:focus-visible, .top-nav a.active, .nav-dropdown summary:hover, .dropdown-menu a.active { background: var(--nav-hover); color: var(--nav-hover-text); }
+      .top-nav a:focus-visible, .nav-dropdown summary:focus-visible { outline: 3px solid #1d63b0; outline-offset: 2px; }
       .nav-dropdown { position: relative; }
-      .nav-dropdown-toggle { border: 0; background: transparent; cursor: pointer; }
-      .nav-dropdown-menu { display: none; position: absolute; top: calc(100% + 6px); right: 0; min-width: 220px; padding: 8px; background: var(--white); border: 1px solid var(--border); border-radius: 10px; box-shadow: var(--shadow); z-index: 20; }
-      .nav-dropdown-menu a { display: block; width: 100%; padding: 9px 12px; white-space: nowrap; }
-      .nav-dropdown:hover .nav-dropdown-menu, .nav-dropdown:focus-within .nav-dropdown-menu, .nav-dropdown.open .nav-dropdown-menu { display: block; }
+      .nav-dropdown summary { cursor: pointer; list-style: none; }
+      .nav-dropdown summary::-webkit-details-marker { display: none; }
+      .dropdown-menu { display: none; position: absolute; top: 100%; right: 0; min-width: 210px; padding: 8px; background: var(--white); border: 1px solid var(--border); border-radius: 12px; box-shadow: var(--shadow); z-index: 20; }
+      .nav-dropdown[open] .dropdown-menu { display: flex; flex-direction: column; }
+      .dropdown-menu a { display: block; width: 100%; border-radius: 8px; white-space: nowrap; }
       main { padding: 48px 20px 64px; }
       .detail-page { max-width: 980px; margin: 0 auto; background: rgba(255, 255, 255, 0.9); border: 1px solid var(--border); border-radius: 18px; box-shadow: var(--shadow); padding: 36px 28px; }
       h1 { text-align: center; color: var(--green); font-size: clamp(2.2rem, 4vw, 3rem); margin-bottom: 28px; }
@@ -44,8 +45,6 @@
       @media (max-width: 700px) {
         .header-inner { flex-direction: column; align-items: flex-start; padding: 14px 0; }
         .top-nav { gap: 8px; }
-        .nav-dropdown { width: 100%; }
-        .nav-dropdown-menu { position: static; width: 100%; margin-top: 6px; box-shadow: none; }
       }
     </style>
   </head>
@@ -58,14 +57,14 @@
           <a href="ad-page.html">Ad Page</a>
           <a href="landing-page.html">Landing Page</a>
           <a href="email.html">Email Page</a>
-          <div class="nav-dropdown active">
-            <button class="nav-dropdown-toggle" type="button" aria-haspopup="true" aria-expanded="false" aria-current="page">Assignments ▾</button>
-            <div class="nav-dropdown-menu">
+          <details class="nav-dropdown">
+            <summary>Assignments</summary>
+            <div class="dropdown-menu">
               <a href="website-audit.html">Website Audit</a>
               <a href="display-ad-campaign.html">Display Ad Campaign</a>
               <a href="email-marketing.html" class="active" aria-current="page">Email Marketing</a>
             </div>
-          </div>
+          </details>
         </nav>
       </div>
     </header>
@@ -84,19 +83,5 @@
         </div>
       </section>
     </main>
-    <script>
-      const dropdown = document.querySelector('.nav-dropdown');
-      const toggle = dropdown.querySelector('.nav-dropdown-toggle');
-      toggle.addEventListener('click', () => {
-        const open = dropdown.classList.toggle('open');
-        toggle.setAttribute('aria-expanded', String(open));
-      });
-      document.addEventListener('click', (event) => {
-        if (!dropdown.contains(event.target)) {
-          dropdown.classList.remove('open');
-          toggle.setAttribute('aria-expanded', 'false');
-        }
-      });
-    </script>
   </body>
 </html>
