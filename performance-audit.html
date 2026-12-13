@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Performance Audit | Cedar Pointe Golf Course</title>
+    <link rel="stylesheet" href="audit-pages.css" />
+    <link rel="stylesheet" href="website-audit-nav.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="container header-inner">
+        <a href="index.html" class="logo" aria-label="Cedar Pointe Home">
+          <img src="cedar-pointe-logo-300x116.png" alt="Cedar Pointe Golf Course" />
+        </a>
+        <nav class="top-nav" aria-label="Main navigation">
+          <a href="index.html">Home</a>
+          <a href="ad-page.html">Ad Page</a>
+          <a href="landing-page.html">Landing Page</a>
+          <a href="email.html">Email Page</a>
+          <details class="nav-dropdown">
+            <summary>Assignments</summary>
+            <div class="dropdown-menu">
+              <a href="display-ad-campaign.html">Display Ad Campaign</a>
+              <a href="email-marketing.html">Email Marketing</a>
+            </div>
+          </details>
+          <details class="nav-dropdown">
+            <summary><a class="nav-overview-link" href="website-audit.html">Website Audit</a></summary>
+            <div class="dropdown-menu">
+              <a href="ui-audit.html">UI Audit</a>
+              <a href="ux-audit.html">UX Audit</a>
+              <a href="seo-audit.html">On-Site SEO Audit</a>
+              <a href="performance-audit.html" class="active" aria-current="page">Performance Audit</a>
+            </div>
+          </details>
+        </nav>
+      </div>
+    </header>
+    <main>
+      <article class="detail-page" aria-labelledby="audit-title">
+        <h1 id="audit-title">Performance Audit</h1>
+        <p class="audit-intro">We tested the speed and technical performance of four key pages on both mobile and desktop using Google Lighthouse.</p>
+        <section class="audit-section">
+          <h2>Performance at a Glance</h2>
+          <div class="table-wrap">
+            <table class="audit-table">
+              <thead>
+                <tr><th scope="col">Area</th><th scope="col">Result</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>Mobile load speed</td><td class="result-poor">Poor: main content takes about 7 to 16 seconds to appear</td></tr>
+                <tr><td>Desktop load speed</td><td class="result-needs-improvement">Mostly good; two pages need improvement</td></tr>
+                <tr><td>Responsiveness after loading</td><td class="result-good">Good</td></tr>
+                <tr><td>Layout stability</td><td class="result-good">Excellent: nothing jumps around while loading</td></tr>
+                <tr><td>Security (HTTPS)</td><td class="result-good">Secure on all pages</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+        <section class="audit-section">
+          <h2>What's Working</h2>
+          <ul class="audit-list">
+            <li>Pages respond quickly once they load.</li>
+            <li>The layout stays stable while loading.</li>
+            <li>Every page is secure (HTTPS).</li>
+          </ul>
+        </section>
+        <section class="audit-section">
+          <h2>Key Issues</h2>
+          <ul class="audit-list">
+            <li>Slow mobile loading: every page tested is well past Google's "poor" mark on mobile, and the homepage is the slowest.</li>
+            <li>Oversized photos: a few large photos make up most of the homepage's size, including one photo saved in an inefficient file format.</li>
+            <li>Server and caching issues: the server is slow to respond, and returning visitors have to re-download files on every visit. These problems appear on every page.</li>
+          </ul>
+        </section>
+        <section class="audit-section">
+          <h2>Recommendations</h2>
+          <ul class="audit-list">
+            <li>Compress large photos and convert them to WebP or JPEG.</li>
+            <li>Contact the web host about slow server response time and short cache settings.</li>
+            <li>Prioritize the homepage, since it's where most visitors land.</li>
+          </ul>
+        </section>
+      </article>
+    </main>
+  </body>
+</html>

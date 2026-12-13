@@ -1,0 +1,14 @@
+.nav-dropdown:hover .dropdown-menu,
+.nav-dropdown:focus-within .dropdown-menu {
+  display: flex;
+  flex-direction: column;
+}
+
+.nav-dropdown summary .nav-overview-link {
+  display: inline-block;
+  padding: 0;
+  border-radius: 0;
+  color: inherit;
+  font: inherit;
+  text-decoration: none;
+}

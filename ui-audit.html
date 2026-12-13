@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>UI Audit | Cedar Pointe Golf Course</title>
+    <link rel="stylesheet" href="audit-pages.css" />
+    <link rel="stylesheet" href="website-audit-nav.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="container header-inner">
+        <a href="index.html" class="logo" aria-label="Cedar Pointe Home">
+          <img src="cedar-pointe-logo-300x116.png" alt="Cedar Pointe Golf Course" />
+        </a>
+        <nav class="top-nav" aria-label="Main navigation">
+          <a href="index.html">Home</a>
+          <a href="ad-page.html">Ad Page</a>
+          <a href="landing-page.html">Landing Page</a>
+          <a href="email.html">Email Page</a>
+          <details class="nav-dropdown">
+            <summary>Assignments</summary>
+            <div class="dropdown-menu">
+              <a href="display-ad-campaign.html">Display Ad Campaign</a>
+              <a href="email-marketing.html">Email Marketing</a>
+            </div>
+          </details>
+          <details class="nav-dropdown">
+            <summary><a class="nav-overview-link" href="website-audit.html">Website Audit</a></summary>
+            <div class="dropdown-menu">
+              <a href="ui-audit.html" class="active" aria-current="page">UI Audit</a>
+              <a href="ux-audit.html">UX Audit</a>
+              <a href="seo-audit.html">On-Site SEO Audit</a>
+              <a href="performance-audit.html">Performance Audit</a>
+            </div>
+          </details>
+        </nav>
+      </div>
+    </header>
+    <main>
+      <article class="detail-page" aria-labelledby="audit-title">
+        <h1 id="audit-title">UI Audit</h1>
+        <p class="audit-intro">We reviewed the visual design and layout of four key pages on the Cedar Pointe Golf Course website: Home, Course Information, Latest News, and Outings &amp; Weddings.</p>
+        <section class="audit-section">
+          <h2>What's Working</h2>
+          <ul class="audit-list">
+            <li>The homepage makes a strong first impression, clearly presenting Cedar Pointe as an 18-hole championship course in Boone, Iowa.</li>
+            <li>The "Book A Tee Time" button is visible above the fold.</li>
+            <li>Photos of the course match the brand and show off the property well.</li>
+            <li>Body text has strong color contrast and is easy to read.</li>
+          </ul>
+        </section>
+        <section class="audit-section">
+          <h2>Key Issues</h2>
+          <ul class="audit-list">
+            <li>Low contrast on some headings: several headings and the navigation titles fall below the recommended accessibility contrast level, which makes them hard to read against background images.</li>
+            <li>Hard-to-skim content: the Course Information page uses long paragraphs, which makes key details like pricing hard to find.</li>
+            <li>Empty news page: the Latest News page has almost no content, so visitors have no reason to come back.</li>
+            <li>Limited event visuals: the Outings &amp; Weddings form is easy to use, but the page lacks photos, pricing, and reviews.</li>
+          </ul>
+        </section>
+        <section class="audit-section">
+          <h2>Recommendations</h2>
+          <ul class="audit-list">
+            <li>Increase the contrast of headings and navigation text so they're readable over images.</li>
+            <li>Break long paragraphs into short sections and bullet points.</li>
+            <li>Post regular news and event updates.</li>
+            <li>Add event photos, starting prices, and customer reviews to the Outings &amp; Weddings page.</li>
+          </ul>
+        </section>
+      </article>
+    </main>
+  </body>
+</html>
