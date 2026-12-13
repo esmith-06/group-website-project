@@ -5,7 +5,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>On-Site SEO Audit | Cedar Pointe Golf Course</title>
     <link rel="stylesheet" href="audit-pages.css" />
+    <link rel="icon" href="data:," />
     <link rel="stylesheet" href="website-audit-nav.css" />
+    <script src="website-audit-nav.js" defer></script>
   </head>
   <body>
     <header class="topbar">
@@ -14,27 +16,30 @@
           <img src="cedar-pointe-logo-300x116.png" alt="Cedar Pointe Golf Course" />
         </a>
         <nav class="top-nav" aria-label="Main navigation">
-          <a href="index.html">Home</a>
-          <a href="ad-page.html">Ad Page</a>
-          <a href="landing-page.html">Landing Page</a>
-          <a href="email.html">Email Page</a>
-          <details class="nav-dropdown">
-            <summary>Assignments</summary>
-            <div class="dropdown-menu">
-              <a href="display-ad-campaign.html">Display Ad Campaign</a>
-              <a href="email-marketing.html">Email Marketing</a>
-            </div>
-          </details>
-          <details class="nav-dropdown">
-            <summary><a class="nav-overview-link" href="website-audit.html">Website Audit</a></summary>
-            <div class="dropdown-menu">
-              <a href="ui-audit.html">UI Audit</a>
-              <a href="ux-audit.html">UX Audit</a>
-              <a href="seo-audit.html" class="active" aria-current="page">On-Site SEO Audit</a>
-              <a href="performance-audit.html">Performance Audit</a>
-            </div>
-          </details>
-        </nav>
+  <a href="index.html">Home</a>
+  <a href="ad-page.html">Ad Page</a>
+  <a href="landing-page.html">Landing Page</a>
+  <a href="email.html">Email Page</a>
+  <div class="nav-dropdown">
+    <button class="nav-label nav-trigger" type="button" aria-expanded="false" aria-controls="assignments-menu" data-nav-toggle>Assignments</button>
+    <div class="dropdown-menu" id="assignments-menu">
+      <a href="display-ad-campaign.html">Display Ad Campaign</a>
+      <a href="email-marketing.html">Email Marketing</a>
+    </div>
+  </div>
+  <div class="nav-dropdown">
+    <div class="nav-control">
+      <a class="nav-label nav-link active" href="website-audit.html">Website Audit</a>
+      <button class="nav-toggle" type="button" aria-label="Show Website Audit pages" aria-expanded="false" aria-controls="website-audit-menu" data-nav-toggle></button>
+    </div>
+    <div class="dropdown-menu" id="website-audit-menu">
+      <a href="ui-audit.html">UI Audit</a>
+      <a href="ux-audit.html">UX Audit</a>
+      <a href="seo-audit.html" class="active" aria-current="page">On-Site SEO Audit</a>
+      <a href="performance-audit.html">Performance Audit</a>
+    </div>
+  </div>
+</nav>
       </div>
     </header>
     <main>

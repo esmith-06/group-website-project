@@ -26,114 +26,10 @@ a {
   color: inherit;
 }
 
-.topbar {
-  background: var(--white);
-  border-bottom: 1px solid #d8d8d8;
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
-}
-
 .container {
   max-width: 1200px;
   margin: 0 auto;
   padding: 0 20px;
-}
-
-.header-inner {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  min-height: 88px;
-}
-
-.logo {
-  display: flex;
-  align-items: center;
-}
-
-.logo img {
-  display: block;
-  height: 58px;
-  width: auto;
-  max-width: 220px;
-  object-fit: contain;
-}
-
-.top-nav {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  flex-wrap: wrap;
-}
-
-.top-nav > a,
-.nav-dropdown summary {
-  padding: 10px 16px;
-  border-radius: 8px;
-  color: #2d2d2d;
-  text-decoration: none;
-  font-weight: 700;
-  cursor: pointer;
-  list-style: none;
-}
-
-.nav-dropdown summary::-webkit-details-marker {
-  display: none;
-}
-
-.top-nav > a:hover,
-.top-nav > a:focus-visible,
-.top-nav > a.active,
-.nav-dropdown summary:hover,
-.dropdown-menu a.active {
-  background: var(--nav-hover);
-  color: #5b1420;
-}
-
-.top-nav a:focus-visible,
-.nav-dropdown summary:focus-visible {
-  outline: 3px solid #1d63b0;
-  outline-offset: 2px;
-}
-
-.nav-dropdown {
-  position: relative;
-}
-
-.nav-dropdown summary .nav-overview-link {
-  display: inline-block;
-  padding: 0;
-  border-radius: 0;
-  color: inherit;
-  font: inherit;
-  text-decoration: none;
-}
-
-.dropdown-menu {
-  display: none;
-  position: absolute;
-  top: 100%;
-  right: 0;
-  min-width: 210px;
-  padding: 8px;
-  background: var(--white);
-  border: 1px solid var(--border);
-  border-radius: 12px;
-  box-shadow: var(--shadow);
-  z-index: 20;
-}
-
-.nav-dropdown[open] .dropdown-menu,
-.nav-dropdown:hover .dropdown-menu,
-.nav-dropdown:focus-within .dropdown-menu {
-  display: flex;
-  flex-direction: column;
-}
-
-.dropdown-menu a {
-  display: block;
-  width: 100%;
-  border-radius: 8px;
-  white-space: nowrap;
 }
 
 main {
@@ -268,21 +164,6 @@ h1 {
 }
 
 @media (max-width: 700px) {
-  .header-inner {
-    flex-direction: column;
-    align-items: flex-start;
-    padding: 14px 0;
-  }
-
-  .top-nav {
-    gap: 4px;
-  }
-
-  .top-nav > a,
-  .nav-dropdown summary {
-    padding: 8px 10px;
-    font-size: 0.9rem;
-  }
 
   main {
     padding: 28px 14px 44px;

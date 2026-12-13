@@ -24,66 +24,6 @@ img { max-width: 100%; display: block; }
 a { color: inherit; }
 .container { width: min(1100px, calc(100% - 40px)); margin: 0 auto; }
 
-.site-header { background: var(--white); border-bottom: 1px solid #ddd; position: sticky; top: 0; z-index: 10; }
-.header-inner { min-height: 88px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
-.logo { display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--burgundy-dark); font-weight: 800; }
-.logo img { height: 58px; width: auto; }
-.top-nav { display: flex; flex-wrap: wrap; gap: 8px; }
-.top-nav a { text-decoration: none; color: #2d2d2d; font-weight: 700; padding: 10px 14px; border-radius: 8px; }
-.top-nav a:hover, .top-nav a:focus-visible, .top-nav a.active { background: #e9d8dc; color: #5b1420; }
-
-.nav-dropdown {
-  position: relative;
-}
-
-.nav-dropdown summary {
-  cursor: pointer;
-  font-weight: 700;
-  padding: 10px 14px;
-  border-radius: 8px;
-  color: #2d2d2d;
-  list-style: none;
-}
-
-.nav-dropdown summary::-webkit-details-marker {
-  display: none;
-}
-
-.nav-dropdown summary:hover {
-  background: #e9d8dc;
-  color: #5b1420;
-}
-
-.nav-dropdown summary:focus-visible {
-  outline: 3px solid #1d63b0;
-  outline-offset: 2px;
-}
-
-.dropdown-menu {
-  display: none;
-  position: absolute;
-  top: 100%;
-  right: 0;
-  min-width: 210px;
-  padding: 8px;
-  background: var(--white);
-  border: 1px solid var(--border);
-  border-radius: 12px;
-  box-shadow: 0 8px 20px rgba(0,0,0,.1);
-  z-index: 110;
-}
-
-.nav-dropdown[open] .dropdown-menu {
-  display: flex;
-  flex-direction: column;
-}
-
-.dropdown-menu a {
-  color: #2d2d2d;
-  border-radius: 8px;
-  white-space: nowrap;
-}
-
 .hero { background: linear-gradient(135deg, var(--burgundy-dark), var(--burgundy)); color: var(--cream); padding: 64px 0 72px; }
 .hero-grid { display: grid; grid-template-columns: 1.08fr 0.92fr; gap: 52px; align-items: center; }
 .eyebrow { color: var(--cream); font-weight: 800; letter-spacing: 0.12em; text-transform: uppercase; margin-bottom: 10px; }
@@ -133,17 +73,16 @@ a { color: inherit; }
     }
     @media (max-width: 640px) {
 .container { width: min(100% - 28px, 1100px); }
-.header-inner { min-height: auto; padding: 12px 0; align-items: flex-start; flex-direction: column; }
-.top-nav { gap: 4px; }
-.top-nav a { padding: 8px 9px; }
 .hero { padding: 44px 0 52px; }
 .hero-grid { gap: 30px; }
 .form-row { grid-template-columns: 1fr; }
 .section { padding: 52px 0; }
     }
   </style>
-  <link rel="stylesheet" href="website-audit-nav.css" />
-</head>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="website-audit-nav.css" />
+    <script src="website-audit-nav.js" defer></script>
+  </head>
 <body>
   <header class="site-header">
     <div class="container header-inner">
@@ -154,24 +93,27 @@ a { color: inherit; }
   <a href="index.html">Home</a>
   <a href="ad-page.html">Ad Page</a>
   <a href="landing-page.html">Landing Page</a>
-  <a class="active" href="email.html" aria-current="page">Email Page</a>
-  <details class="nav-dropdown">
-    <summary>Assignments</summary>
-    <div class="dropdown-menu">
+  <a href="email.html" class="active" aria-current="page">Email Page</a>
+  <div class="nav-dropdown">
+    <button class="nav-label nav-trigger" type="button" aria-expanded="false" aria-controls="assignments-menu" data-nav-toggle>Assignments</button>
+    <div class="dropdown-menu" id="assignments-menu">
       <a href="display-ad-campaign.html">Display Ad Campaign</a>
       <a href="email-marketing.html">Email Marketing</a>
     </div>
-  </details>
-  <details class="nav-dropdown">
-    <summary><a class="nav-overview-link" href="website-audit.html">Website Audit</a></summary>
-    <div class="dropdown-menu">
+  </div>
+  <div class="nav-dropdown">
+    <div class="nav-control">
+      <a class="nav-label nav-link" href="website-audit.html">Website Audit</a>
+      <button class="nav-toggle" type="button" aria-label="Show Website Audit pages" aria-expanded="false" aria-controls="website-audit-menu" data-nav-toggle></button>
+    </div>
+    <div class="dropdown-menu" id="website-audit-menu">
       <a href="ui-audit.html">UI Audit</a>
       <a href="ux-audit.html">UX Audit</a>
       <a href="seo-audit.html">On-Site SEO Audit</a>
       <a href="performance-audit.html">Performance Audit</a>
     </div>
-  </details>
-      </nav>
+  </div>
+</nav>
     </div>
   </header>
 

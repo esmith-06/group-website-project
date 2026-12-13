@@ -45,118 +45,10 @@ select {
   font: inherit;
 }
 
-.topbar {
-  position: static;
-  background: var(--white);
-  border-bottom: 1px solid #d8d8d8;
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
-  z-index: 1;
-}
-
 .container {
   max-width: 1200px;
   margin: 0 auto;
   padding: 0 20px;
-}
-
-.header-inner {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  min-height: 88px;
-}
-
-.logo {
-  display: flex;
-  align-items: center;
-  min-width: 0;
-}
-
-.logo img {
-  height: 58px;
-  width: auto;
-  max-width: 220px;
-  object-fit: contain;
-}
-
-.top-nav {
-  display: flex;
-  align-items: center;
-  gap: 14px;
-  flex-wrap: wrap;
-}
-
-.top-nav a {
-  text-decoration: none;
-  color: #2d2d2d;
-  font-weight: 700;
-  padding: 10px 16px;
-  border-radius: 8px;
-  transition: background-color 0.18s ease, color 0.18s ease;
-}
-
-.top-nav a:hover,
-.top-nav a:focus-visible,
-.top-nav a.active {
-  background: var(--nav-hover);
-  color: var(--burgundy-dark);
-}
-
-.top-nav a:focus-visible {
-  outline: 3px solid #1d63b0;
-  outline-offset: 2px;
-}
-
-.nav-dropdown {
-  position: relative;
-}
-
-.nav-dropdown summary {
-  text-decoration: none;
-  color: #2d2d2d;
-  font-weight: 700;
-  padding: 10px 16px;
-  border-radius: 8px;
-  cursor: pointer;
-  list-style: none;
-}
-
-.nav-dropdown summary::-webkit-details-marker {
-  display: none;
-}
-
-.nav-dropdown summary:hover {
-  background: var(--nav-hover);
-  color: var(--burgundy-dark);
-}
-
-.nav-dropdown summary:focus-visible {
-  outline: 3px solid #1d63b0;
-  outline-offset: 2px;
-}
-
-.dropdown-menu {
-  display: none;
-  position: absolute;
-  top: 100%;
-  right: 0;
-  min-width: 210px;
-  padding: 8px;
-  background: var(--white);
-  border: 1px solid var(--border);
-  border-radius: 12px;
-  box-shadow: var(--shadow);
-  z-index: 10;
-}
-
-.nav-dropdown[open] .dropdown-menu {
-  display: flex;
-  flex-direction: column;
-}
-
-.dropdown-menu a {
-  border-radius: 8px;
-  white-space: nowrap;
 }
 
 main {
@@ -574,16 +466,6 @@ button:focus-visible {
 }
 
 @media (max-width: 700px) {
-  .header-inner {
-    flex-direction: column;
-    align-items: flex-start;
-    padding-top: 14px;
-    padding-bottom: 14px;
-  }
-
-  .top-nav {
-    gap: 8px;
-  }
 
   .field-row,
   .booking-selects,
