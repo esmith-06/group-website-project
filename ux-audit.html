@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>UX Audit | Cedar Pointe Golf Course</title>
+    <link rel="stylesheet" href="audit-pages.css" />
+    <link rel="stylesheet" href="website-audit-nav.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="container header-inner">
+        <a href="index.html" class="logo" aria-label="Cedar Pointe Home">
+          <img src="cedar-pointe-logo-300x116.png" alt="Cedar Pointe Golf Course" />
+        </a>
+        <nav class="top-nav" aria-label="Main navigation">
+          <a href="index.html">Home</a>
+          <a href="ad-page.html">Ad Page</a>
+          <a href="landing-page.html">Landing Page</a>
+          <a href="email.html">Email Page</a>
+          <details class="nav-dropdown">
+            <summary>Assignments</summary>
+            <div class="dropdown-menu">
+              <a href="display-ad-campaign.html">Display Ad Campaign</a>
+              <a href="email-marketing.html">Email Marketing</a>
+            </div>
+          </details>
+          <details class="nav-dropdown">
+            <summary><a class="nav-overview-link" href="website-audit.html">Website Audit</a></summary>
+            <div class="dropdown-menu">
+              <a href="ui-audit.html">UI Audit</a>
+              <a href="ux-audit.html" class="active" aria-current="page">UX Audit</a>
+              <a href="seo-audit.html">On-Site SEO Audit</a>
+              <a href="performance-audit.html">Performance Audit</a>
+            </div>
+          </details>
+        </nav>
+      </div>
+    </header>
+    <main>
+      <article class="detail-page" aria-labelledby="audit-title">
+        <h1 id="audit-title">UX Audit</h1>
+        <p class="audit-intro">We tested how easily visitors can find information and take action on the site by having each team member complete three common customer tasks.</p>
+        <section class="audit-section">
+          <h2>Visitor Task Results</h2>
+          <div class="table-wrap">
+            <table class="audit-table">
+              <thead>
+                <tr><th scope="col">Task</th><th scope="col">Completion Rate</th><th scope="col">Avg. Time</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>Find weekend 18-hole price with cart and how to book</td><td>100%</td><td>About 68 seconds</td></tr>
+                <tr><td>Find season pass prices</td><td>100%</td><td>About 11 seconds</td></tr>
+                <tr><td>Find event space info and how to inquire</td><td>100%</td><td>About 48 seconds</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+        <section class="audit-section">
+          <h2>What's Working</h2>
+          <ul class="audit-list">
+            <li>Every tester completed every task.</li>
+            <li>The homepage clearly shows what Cedar Pointe offers and what to do next ("Book A Tee Time").</li>
+            <li>Season pass pricing was quick and easy to find.</li>
+          </ul>
+        </section>
+        <section class="audit-section">
+          <h2>Key Issues</h2>
+          <ul class="audit-list">
+            <li>Missing cart prices at booking: the booking page doesn't show cart rental fees or a total cost, so visitors have to leave the page to find it.</li>
+            <li>Scattered event information: event details are broad and kept apart from the event contact information, which makes it unclear how to inquire.</li>
+            <li>No clear reason to choose Cedar Pointe: the homepage explains what the course is, but not why a golfer should pick it over nearby courses.</li>
+          </ul>
+        </section>
+        <section class="audit-section">
+          <h2>Recommendations</h2>
+          <ul class="audit-list">
+            <li>Show cart pricing and total cost directly on the tee time booking page.</li>
+            <li>Combine all event information, pricing, and an inquiry button on one page.</li>
+            <li>Add two or three reasons to choose Cedar Pointe (unique course features or amenities) to the top of the homepage.</li>
+          </ul>
+        </section>
+      </article>
+    </main>
+  </body>
+</html>

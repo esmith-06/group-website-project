@@ -94,6 +94,7 @@
       @media(max-width:700px) { .team-grid { grid-template-columns:1fr; } .team-card img { height:320px; } }
       @media(max-width:600px) { .header-inner { flex-direction:column; align-items:flex-start; padding:14px 0; } .top-nav { gap:8px; } .overview-box,.assignment-card { padding:20px 16px; } }
     </style>
+        <link rel="stylesheet" href="website-audit-nav.css" />
   </head>
   <body>
     <header class="topbar"><div class="container header-inner">
@@ -106,9 +107,17 @@
   <details class="nav-dropdown">
     <summary>Assignments</summary>
     <div class="dropdown-menu">
-      <a href="website-audit.html">Website Audit</a>
       <a href="display-ad-campaign.html">Display Ad Campaign</a>
       <a href="email-marketing.html">Email Marketing</a>
+    </div>
+  </details>
+  <details class="nav-dropdown">
+    <summary><a class="nav-overview-link" href="website-audit.html">Website Audit</a></summary>
+    <div class="dropdown-menu">
+      <a href="ui-audit.html">UI Audit</a>
+      <a href="ux-audit.html">UX Audit</a>
+      <a href="seo-audit.html">On-Site SEO Audit</a>
+      <a href="performance-audit.html">Performance Audit</a>
     </div>
   </details>
 </nav>

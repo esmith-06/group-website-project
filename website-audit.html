@@ -3,210 +3,9 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Website Audit</title>
-    <style>
-      :root {
-        --green: #1d4d3f;
-        --green-dark: #163e32;
-        --white: #ffffff;
-        --light-bg: #f5f4f1;
-        --muted: #555555;
-        --border: #dfdad5;
-        --shadow: 0 10px 24px rgba(0, 0, 0, 0.08);
-      }
-
-      * {
-        box-sizing: border-box;
-        margin: 0;
-        padding: 0;
-      }
-
-      body {
-        margin: 0;
-        font-family: Arial, sans-serif;
-        background: var(--light-bg);
-        color: #1d1d1d;
-        line-height: 1.6;
-      }
-
-      img {
-        display: block;
-        max-width: 100%;
-      }
-
-      a {
-        color: inherit;
-      }
-
-      .topbar {
-        background: var(--white);
-        border-bottom: 1px solid #d8d8d8;
-        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
-      }
-
-      .container {
-        max-width: 1200px;
-        margin: 0 auto;
-        padding: 0 20px;
-      }
-
-      .header-inner {
-        display: flex;
-        align-items: center;
-        justify-content: space-between;
-        min-height: 88px;
-      }
-
-      .logo {
-        display: flex;
-        align-items: center;
-      }
-
-      .logo img {
-        height: 58px;
-        width: auto;
-        max-width: 220px;
-        object-fit: contain;
-      }
-
-      .home-link {
-        display: inline-block;
-        padding: 10px 16px;
-        border-radius: 999px;
-        background: var(--green);
-        color: var(--white);
-        text-decoration: none;
-        font-weight: 700;
-      }
-
-      .home-link:hover,
-      .home-link:focus-visible {
-        background: var(--green-dark);
-      }
-
-      main {
-        padding: 48px 20px 64px;
-      }
-
-      .detail-page {
-        max-width: 980px;
-        margin: 0 auto;
-        background: rgba(255, 255, 255, 0.9);
-        border: 1px solid var(--border);
-        border-radius: 18px;
-        box-shadow: var(--shadow);
-        padding: 36px 28px;
-      }
-
-      h1 {
-        text-align: center;
-        color: var(--green);
-        font-size: clamp(2.2rem, 4vw, 3rem);
-        margin-bottom: 28px;
-      }
-
-      .content-box {
-        min-height: 220px;
-        background: #f9f9f8;
-        border: 1px solid var(--border);
-        border-radius: 16px;
-        padding: 24px 20px;
-      }
-
-      .content-box p {
-        color: #2d2d2d;
-        font-size: 1.03rem;
-        line-height: 1.7;
-      }
-
-      .content-box h2 {
-        color: var(--green);
-        font-size: 1.35rem;
-        margin: 1.5rem 0 0.75rem;
-      }
-
-      
-      .top-nav {
-        display: flex;
-        align-items: center;
-        gap: 8px;
-        flex-wrap: wrap;
-      }
-
-      .top-nav a,
-      .nav-dropdown summary {
-        padding: 10px 16px;
-        border-radius: 8px;
-        color: #2d2d2d;
-        text-decoration: none;
-        font-weight: 700;
-        cursor: pointer;
-        list-style: none;
-      }
-
-      .nav-dropdown summary::-webkit-details-marker {
-        display: none;
-      }
-
-      .top-nav a:hover,
-      .nav-dropdown summary:hover,
-      .top-nav a.active,
-      .dropdown-menu a.active {
-        background: #e9d8dc;
-        color: #5b1420;
-      }
-
-      .nav-dropdown {
-        position: relative;
-      }
-
-      .dropdown-menu {
-        display: none;
-        position: absolute;
-        top: 100%;
-        right: 0;
-        min-width: 210px;
-        padding: 8px;
-        background: var(--white);
-        border: 1px solid var(--border);
-        border-radius: 12px;
-        box-shadow: var(--shadow);
-        z-index: 10;
-      }
-
-      .nav-dropdown[open] .dropdown-menu {
-        display: flex;
-        flex-direction: column;
-      }
-
-      .dropdown-menu a {
-        border-radius: 8px;
-        white-space: nowrap;
-      }
-
-     
-      @media (max-width: 600px) {
-        .top-nav {
-          width: 100%;
-          gap: 4px;
-        }
-
-        .top-nav a,
-        .nav-dropdown summary {
-          padding: 8px 10px;
-          font-size: 0.9rem;
-        }
-
-        .header-inner {
-          flex-direction: column;
-          align-items: flex-start;
-          justify-content: center;
-          padding-top: 14px;
-          padding-bottom: 14px;
-        }
-      }
-
-    </style>
+    <title>Website Audit | Cedar Pointe Golf Course</title>
+    <link rel="stylesheet" href="audit-pages.css" />
+    <link rel="stylesheet" href="website-audit-nav.css" />
   </head>
   <body>
     <header class="topbar">
@@ -214,7 +13,6 @@
         <a href="index.html" class="logo" aria-label="Cedar Pointe Home">
           <img src="cedar-pointe-logo-300x116.png" alt="Cedar Pointe Golf Course" />
         </a>
-       
         <nav class="top-nav" aria-label="Main navigation">
           <a href="index.html">Home</a>
           <a href="ad-page.html">Ad Page</a>
@@ -223,52 +21,64 @@
           <details class="nav-dropdown">
             <summary>Assignments</summary>
             <div class="dropdown-menu">
-              <a href="website-audit.html" class="active" aria-current="page">Website Audit</a>
               <a href="display-ad-campaign.html">Display Ad Campaign</a>
               <a href="email-marketing.html">Email Marketing</a>
             </div>
           </details>
+          <details class="nav-dropdown">
+            <summary><a class="nav-overview-link" href="website-audit.html">Website Audit</a></summary>
+            <div class="dropdown-menu">
+              <a href="ui-audit.html">UI Audit</a>
+              <a href="ux-audit.html">UX Audit</a>
+              <a href="seo-audit.html">On-Site SEO Audit</a>
+              <a href="performance-audit.html">Performance Audit</a>
+            </div>
+          </details>
         </nav>
-
       </div>
     </header>
-
     <main>
       <section class="detail-page" aria-labelledby="website-audit-title">
         <h1 id="website-audit-title">Website Audit</h1>
-        <div class="content-box">
-          <p>
-            For this assignment, we worked as a group to complete a website audit of Cedar Pointe Golf Course. Our goal was to evaluate the business's website and identify opportunities to improve its design, customer experience, search engine visibility, and overall performance. We selected four pages to evaluate throughout the project: the homepage, Course Information, Latest News, and Outings &amp; Weddings.
-          </p>
+        <p class="audit-intro">We audited the Cedar Pointe Golf Course website (cedarpointegolfcourse.com) to see how well it helps golfers find information and book a round or event. We focused on four key pages: Home, Course Information, Latest News, and Outings &amp; Weddings.</p>
 
-          <p>
-            We divided our audit into four main sections: user interface (UI), user experience (UX), on-site SEO, and website performance.
-          </p>
+        <section class="audit-section">
+          <h2>Summary</h2>
+          <p>The site has a strong foundation. The homepage clearly presents Cedar Pointe as an 18-hole championship course in Boone, Iowa, and points visitors to "Book A Tee Time." Every tester completed every task we tested, the site is secure, and it ranks first on Google for its name. The issues we found are mostly quick, low-cost fixes. The biggest is slow loading on phones.</p>
+        </section>
 
-          <h2>User Interface (UI):</h2>
-          <p>
-            We evaluated the website's overall appearance, including its colors, fonts, images, buttons, spacing, and consistency across pages. We identified areas for improvement, such as making the "Book A Tee Time" button more noticeable, breaking up lengthy paragraphs, adding more content to the Latest News page, and including additional event photos and customer testimonials on the Outings &amp; Weddings page. We also used Chrome Developer Tools to measure color contrast and identify accessibility issues.
-          </p>
+        <section class="audit-section">
+          <h2>Top Recommendations</h2>
+          <ol class="numbered-list">
+            <li>Speed up the site on mobile by compressing large photos and fixing hosting settings.</li>
+            <li>Show cart rental prices directly on the tee time booking page.</li>
+            <li>Put all event information, pricing, and an inquiry button on one page.</li>
+            <li>Add a few clear reasons to choose Cedar Pointe to the top of the homepage.</li>
+            <li>Fix basic SEO issues: a typo in the Google description, missing image descriptions, and page titles that don't match their content.</li>
+          </ol>
+        </section>
 
-          <h2>User Experience (UX):</h2>
-          <p>
-            We evaluated how easily visitors could navigate the website and find important information. We completed the WWWWWW test to determine whether the homepage clearly communicates what the business offers, why customers should choose it, and what action they should take next. We also created three realistic customer tasks involving tee time pricing, season passes, and event information. Each group member independently completed the tasks and recorded completion times, clicks, and areas of confusion. All members successfully completed the tasks, but we identified opportunities to make certain information easier to find.
-          </p>
-
-          <h2>On-Site SEO:</h2>
-          <p>
-            We researched 12 potential keywords and selected five target keywords to evaluate Cedar Pointe's search visibility. We checked its Google rankings and examined the four pages for keyword placement in URLs, title tags, headings, main content, image alt text, and anchor text. We also evaluated meta descriptions, word counts, canonical tags, and indexed pages. We identified opportunities to improve image descriptions, correct spelling errors, and add missing meta descriptions.
-          </p>
-
-          <h2>Website Performance:</h2>
-          <p>
-            We used Chrome Developer Tools and Lighthouse to evaluate all four pages on desktop and mobile devices. We recorded performance scores, loading times, accessibility, and other technical measurements. We found that the website performed noticeably better on desktop than mobile, with mobile performance scores ranging from 62–65. We also identified slow loading times, large image files, and opportunities to improve caching and image optimization.
-          </p>
-
-          <p>
-            This assignment allowed us to apply concepts from class to a real business website. We used research, testing, and measurable results to identify what Cedar Pointe is doing well and what could be improved to make its website more effective for potential customers.
-          </p>
-        </div>
+        <section class="audit-section" aria-labelledby="explore-audits">
+          <h2 id="explore-audits">Explore the Audits</h2>
+          <div class="audit-grid">
+            <a class="audit-card" href="ui-audit.html">
+              <h3>UI Audit</h3>
+              <p>Visual design, layout, and readability.</p>
+            </a>
+            <a class="audit-card" href="ux-audit.html">
+              <h3>UX Audit</h3>
+              <p>How easily visitors can find information and take action.</p>
+            </a>
+            <a class="audit-card" href="seo-audit.html">
+              <h3>On-Site SEO Audit</h3>
+              <p>How well the site shows up in Google search.</p>
+            </a>
+            <a class="audit-card" href="performance-audit.html">
+              <h3>Performance Audit</h3>
+              <p>Page speed and technical health.</p>
+            </a>
+          </div>
+        </section>
       </section>
     </main>
   </body>
